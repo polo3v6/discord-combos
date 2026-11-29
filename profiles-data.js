@@ -1,5 +1,10 @@
 ﻿window.PROFILES = [
     {
+        "name":  "serial experiments lain",
+        "pfp":  "assets/profiles/serial%20experiments%20lain/pfp.png",
+        "banner":  "assets/profiles/serial%20experiments%20lain/banner.png"
+    },
+    {
         "name":  "wifiskeleton",
         "pfp":  "assets/profiles/wifiskeleton/pfp.jpg",
         "banner":  "assets/profiles/wifiskeleton/banner.jpg"
@@ -20,19 +25,14 @@
         "banner":  "assets/profiles/random%20combo/banner.jpg"
     },
     {
-        "name":  "hood night",
-        "pfp":  "assets/profiles/hood%20night/pfp.jpg",
-        "banner":  "assets/profiles/hood%20night/banner.jpg"
-    },
-    {
-        "name":  "twilight",
-        "pfp":  "assets/profiles/twilight/pfp.jpg",
-        "banner":  "assets/profiles/twilight/banner.jpg"
-    },
-    {
         "name":  "polo cat",
         "pfp":  "assets/profiles/polo%20cat/pfp.jpg",
         "banner":  "assets/blank.svg"
+    },
+    {
+        "name":  "hood night",
+        "pfp":  "assets/profiles/hood%20night/pfp.jpg",
+        "banner":  "assets/profiles/hood%20night/banner.jpg"
     },
     {
         "name":  "edgy pfp",
@@ -43,5 +43,10 @@
         "name":  "og polo",
         "pfp":  "assets/profiles/og%20polo/pfp.jpg",
         "banner":  "assets/blank.svg"
+    },
+    {
+        "name":  "twilight",
+        "pfp":  "assets/profiles/twilight/pfp.jpg",
+        "banner":  "assets/profiles/twilight/banner.jpg"
     }
 ];
