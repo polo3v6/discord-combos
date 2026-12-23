@@ -1,5 +1,10 @@
 ﻿window.PROFILES = [
     {
+        "name":  "random anime combo",
+        "pfp":  "assets/profiles/random%20anime%20combo/pfp.jpg",
+        "banner":  "assets/profiles/random%20anime%20combo/banner.jpg"
+    },
+    {
         "name":  "serial experiments lain",
         "pfp":  "assets/profiles/serial%20experiments%20lain/pfp.png",
         "banner":  "assets/profiles/serial%20experiments%20lain/banner.png"
